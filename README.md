@@ -1,6 +1,5 @@
 # 프로젝트 포트폴리오
 
-I’m interested in using statistical modeling to study human perception and explainable AI to understand what drives model predictions.
 
 ## 대표 프로젝트
 
