@@ -1,0 +1,11 @@
+/data/
+/results/
+.venv/
+__pycache__/
+*.py[cod]
+.plot_cache/
+.analysis_packages/
+.Rhistory
+.RData
+.env
+.env.*

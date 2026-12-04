@@ -1,0 +1,10 @@
+data/raw/
+data/processed/
+results/
+presentation/assets/
+research_summary.md
+hypothesis_results.md
+robustness_analysis.md
+clinical_interpretation.md
+research_limitations.md
+.ipynb_checkpoints/
