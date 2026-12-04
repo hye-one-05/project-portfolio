@@ -1,59 +1,45 @@
 # 프로젝트 포트폴리오
 
-서비스 개발과 데이터 분석 과정에서 맡은 일, 확인한 결과, 다시 실행해 볼 수 있는 예시를 정리했습니다. 실행 예시는 각 폴더의 README에서 확인할 수 있습니다.
+학교 수업, 연구·학술 활동, 공모전에서 진행한 프로젝트와 개인 개발 작업을 모았습니다. 프로젝트별로 제가 다룬 문제와 작업 내용, 공개한 자료를 정리했습니다.
 
-대표 작업인 [EYES](projects/eyes-shopping/README.md), [먹어보조](https://github.com/ErenzaL/Meogeobojo), [AI 생성 음성·음악 탐지](projects/deepvoice-detection/README.md)에서 각각 사용자 안내, 추천 모델 검증, 모델 추론 과정을 확인할 수 있습니다.
+## 학교 과제
 
-코드 일부를 선별한 프로젝트와 원 발표를 참고해 새로 작성한 데모를 각 항목에서 밝힙니다. 공개 예시의 합성 데이터로 얻은 수치는 원 프로젝트의 성능과 구분합니다.
+| 프로젝트 | 작업 내용 · 담당 범위 | 볼 수 있는 자료 |
+|---|---|---|
+| **대표 · [먹어보조](https://github.com/ErenzaL/Meogeobojo)** | 캡스톤 팀에서 캠퍼스 주변 음식점 추천 모델의 설계와 검증을 맡았습니다. 같은 조건에서 거리순 추천과 취향·거리 추천을 비교했고, 두 방식 모두 상위 5곳과 그 순서가 저장된 결과와 일치했습니다. | 팀 저장소 |
+| [EYES · 시각장애인 상품 구매 보조](projects/eyes-shopping/README.md) | 상품 포장의 글자 방향과 인식 신뢰도를 이용해 재촬영이 필요한 경우를 판별하고, 구매에 필요한 정보를 안내했습니다. | OCR 판정 코드 · 가상 상품 예시 |
+| [졸업요건 RAG 챗봇](projects/graduation-search/README.md) | 졸업요건 질문과 규정 문장의 문자 유사도를 계산해 답변의 근거가 될 조항을 찾았습니다. | 검색 코드 · 가상 규정 |
+| [매장 결제 키오스크](projects/checkout-kiosk/README.md) | 성인·학생 인원, 결제 수단, 예약금 납부 여부를 반영해 최종 결제액을 계산했습니다. | Python 프로그램 · 결제 예시 |
+| [PHROG · 개구리 점프 게임](projects/phrog-game/README.md) | Scratch 팀 과제로 개구리의 이동, 연잎과의 접촉, 점수 갱신과 게임 종료 흐름을 다뤘습니다. | 게임 규칙과 동작 설명 |
+| [IMAD-Net · 영상 이상행동 탐지](projects/imad-net/README.md) | 팀 프로젝트의 최종 발표를 맡았습니다. 영상 구간별 점수로 경보 시점을 찾는 과정과 이상행동을 놓친 사례를 설명했습니다. | 구간 점수 처리 코드 · 가상 입력 |
+| 뇌교종 XAI | 임상 특성만 사용한 모델과 유전자 특성을 추가한 모델을 같은 데이터 분할에서 비교하고, SHAP으로 예측에 영향을 준 특성을 해석했습니다. | 분석 요약 |
+| [생성형 AI 관련 한국어 댓글 분석](projects/comment-cleaning/README.md) | HTML과 URL을 정리하면서 댓글의 문장부호를 보존하는 전처리를 수행했습니다. | 전처리 코드 · 가상 문장 |
+| [Steam 게임 흥행 요인 분석](projects/steam-analysis/README.md) | 팀 과제로 게임 가격·장르·리뷰의 관계를 살폈습니다. 리뷰 수를 흥행 지표로 삼고 장르별 긍정 리뷰 비율을 비교했습니다. | R 분석 코드 · 가상 게임 데이터 |
+| [분기별 가스 생산량 예측](projects/seasonal-forecast/README.md) | 호주 분기별 가스 생산량을 계절 ARIMA와 ETS로 예측하고, 학습에서 제외한 마지막 8분기의 오차를 비교했습니다. | 시계열 분석 코드 · 합성 데이터 |
+| [와인 품질 분류](projects/wine-quality/README.md) | 품질 점수 6점을 기준으로 등급을 나누고, 로지스틱 회귀로 특성과 등급의 관계를 분석했습니다. | 분류 코드 · 합성 데이터 |
+| [스마트폰 움직임 분류](projects/motion-features/README.md) | 세 축의 가속도를 하나의 크기로 변환하고, 활동 구간별 평균과 RMS 등의 특징을 계산했습니다. | 특징 계산 코드 · 가상 센서 기록 |
+| [배송 위치 군집화](projects/delivery-clusters/README.md) | Orange에서 좌표 입력, k-means 군집화, 산점도와 지도를 연결해 배송 지점의 분포를 살폈습니다. | Orange 워크플로 · 가상 좌표 |
+| [NEST · 육아 친화 주거 기획](projects/family-housing/README.md) | 공동 주거와 개인 주거를 돌봄 접근성, 공간의 독립성, 이용자 부담에 따라 비교했습니다. | 기획 요약 |
 
-## 서비스·소프트웨어
+## 연구·학술 활동
 
-| 프로젝트 | 여기서 볼 수 있는 내용 |
-|---|---|
-| [EYES · 상품 구매 음성 안내](projects/eyes-shopping/README.md) | 원본 OCR 보조 함수와 가상 상품 예시 |
-| [다시안부](projects/city-care/README.md) | 가상 가구의 안부 연락 우선순위와 합성 상황 1,080건 검증 |
-| [졸업요건 챗봇](projects/graduation-search/README.md) | 원본 문자 검색 함수와 가상 규정 |
-| [MY MEMO](projects/desktop-memo/README.md) | 원본 디데이·이전 저장 형식 처리 코드 |
-| [매장 결제 키오스크](projects/checkout-kiosk/README.md) | 보고서의 산식으로 복원한 결제 예시 |
-| [편지 매칭](projects/letter-matching/README.md) | 가상 편지로 작동하는 추천 예시 |
-| [보행 지원 경로](projects/accessible-routes/README.md) | 가상 지도에서 조건별 경로 선택 |
-| [투자 학습](projects/investment-learning/README.md) | 독립적으로 작성한 퀴즈와 오답 복습 |
-| [PHROG · Scratch 게임](projects/phrog-game/README.md) | 팀 게임의 조작·점수 체계 소개 |
+| 프로젝트 | 작업 내용 · 담당 범위 | 볼 수 있는 자료 |
+|---|---|---|
+| **대표 · 익숙한 냄새와 쾌적성** | 학술제에서 같은 사람이 평소보다 더 익숙하다고 평가한 냄새에 더 높은 쾌적성 점수를 주는지 분석했습니다. 사람과 냄새에 따른 차이를 혼합모형에 반영하고 참여자 단위로 검증했습니다. | 학술제 연구 요약 |
+| [상용차 안전위험 프로파일링](projects/fleet-risk/README.md) | 공동 연구에서 상용차 운행기록과 운전자·업체 특성을 함께 분석했습니다. 주행거리를 고려해 집단별 위험운전 빈도를 비교했습니다. | 집계 코드 · 가상 집단 데이터 |
+| Tello 손동작 제어 | 연구실에서 웹캠에 잡힌 손동작을 드론 제어 신호로 변환했습니다. 손동작 판정과 장치 제어를 나눠 점검했습니다. | 제어 방식 요약 |
+| [Google Flow · 생성 영상의 연속성](projects/video-prompt-study/README.md) | 연구실 세미나에서 네 가지 프롬프트의 결과를 비교하고, 장면 중간에 물체가 사라지는 현상을 관찰했습니다. | 실험 방법 · 관찰 결과 |
 
-## AI·데이터 분석
+## 공모전·기타 활동
 
-| 프로젝트 | 여기서 볼 수 있는 내용 |
-|---|---|
-| [AI 생성 음성·음악 탐지](projects/deepvoice-detection/README.md) | 원본 추론 분기 함수와 합성 점수 |
-| [IMAD-Net · 영상 이상행동 탐지](projects/imad-net/README.md) | 합성 구간 점수의 이상 구간 추출 |
-| [상용차 위험 프로파일링](projects/fleet-risk/README.md) | 공동 연구 방법을 설명하는 합성 집계 |
-| [생성형 AI 관련 한국어 댓글](projects/comment-cleaning/README.md) | 원본 전처리 함수와 가상 문장 |
-| [Steam 게임 흥행 요인](projects/steam-analysis/README.md) | 재작성한 집계 코드와 가상 게임 지표 |
-| [분기별 시계열 예측](projects/seasonal-forecast/README.md) | 기존 모델 설정·평가 설계와 가상 시계열 |
-| [와인 품질 분류](projects/wine-quality/README.md) | 기존 비교 기준과 합성 데이터 |
-| [스마트폰 움직임 분류](projects/motion-features/README.md) | 가상 가속도의 구간별 특징 계산 |
-| [배송 위치 군집화](projects/delivery-clusters/README.md) | 원본 Orange 노드 연결과 가상 좌표 |
-| [항만 선박 정보 매칭](projects/vessel-matching/README.md) | 매칭 문제와 오류 분석 소개 |
-| [블랙박스 영상 분석](projects/dashcam-analysis/README.md) | 단계별 평가와 관찰 한계 소개 |
-
-## 실험·기획
-
-| 프로젝트 | 여기서 볼 수 있는 내용 |
-|---|---|
-| [생성 영상의 연속성](projects/video-prompt-study/README.md) | 물체 소실을 비교하는 관찰 방법 |
-| [육아 친화 주거 기획](projects/family-housing/README.md) | 공동·개인 주거 선택지 비교 |
-
-## 팀 저장소
-
-| 프로젝트 | 이력 |
-|---|---|
-| [먹어보조](https://github.com/ErenzaL/Meogeobojo) | 캠퍼스 주변 음식점의 추천 모델 설계·검증 담당. 로컬의 기본 설정으로 다시 계산한 결과, 거리순과 취향·거리 추천 모두 상위 5곳의 식별자와 순서가 저장 결과와 일치했습니다. |
-| [GARIM](https://github.com/seoyoung9220/AIoT-GARIM) | 문서의 개인정보를 탐지하고 가리는 팀 프로젝트입니다. 구현 범위는 팀 저장소에서 확인할 수 있습니다. |
-
-## 별도 저장소에서 관리하는 프로젝트
-
-| 프로젝트 | 연구·개발 내용 |
-|---|---|
-| 익숙한 냄새와 쾌적성 | 개인별 반복 측정을 반영한 혼합모형으로 냄새의 익숙함과 쾌적성의 관계를 분석하고, 참여자 단위로 검증했습니다. |
-| 뇌교종 XAI | 임상 특성만 사용한 분류 모델과 유전자 특성까지 사용한 모델을 같은 분할에서 비교하고, SHAP으로 예측을 해석했습니다. |
-| Tello 제스처 제어 | 웹캠의 손동작을 제어 신호로 변환했습니다. 손동작 판정과 실제 기체의 동작을 구분해 검증하는 구조입니다. |
+| 프로젝트 | 작업 내용 · 담당 범위 | 볼 수 있는 자료 |
+|---|---|---|
+| **대표 · [DACON 딥보이스 탐지](projects/deepvoice-detection/README.md)** | 음성과 음악이 각각 얼마나 뚜렷한지에 따라 분석 경로를 선택하는 규칙을 설계했습니다. 두 성분이 섞인 파일을 음성 전용으로 잘못 분류하는 조건을 점검했습니다. | 추론 분기 코드 · 합성 점수 · 오류 사례 |
+| [DACON · 항만 선박 정보 매칭](projects/vessel-matching/README.md) | 선박 이름의 표기 차이와 제원 오류를 고려해 같은 선박을 찾고, 후보의 순서가 바뀌는 사례를 분석했습니다. | 후보 검색 · 오류 분석 요약 |
+| [DACON · 블랙박스 영상 분석](projects/dashcam-analysis/README.md) | 사고 전후를 구분하는 영상 분석에서 촬영 조건에 따른 판단 차이를 검토했습니다. | 단계별 평가 방법 |
+| [다시안부 · 안부 연락 우선순위](projects/city-care/README.md) | 개인의 평소 생활 패턴과 최근 변화를 함께 보는 연락 기준을 설계하고, 합성 가구 540곳의 1,080개 상황에서 평가했습니다. | 판단 코드 · 합성 평가 결과 |
+| [read.hsk · 관심사 기반 편지 매칭](projects/letter-matching/README.md) | 아이디어 공모전에서 익명 편지로 상대를 찾는 서비스를 기획했습니다. 글에서 찾은 관심사와 추천 이유를 함께 보여줍니다. | 브라우저 예시 · 가상 편지 |
+| [가라사대 · 보행 지원 경로](projects/accessible-routes/README.md) | 아이디어 공모전에서 계단과 길의 폭을 고려한 경로 안내를 기획했습니다. 가상 지도에서 이용 조건에 따라 경로를 비교할 수 있습니다. | 경로 탐색 코드 · 가상 지도 |
+| [투자 학습 퀴즈](projects/investment-learning/README.md) | 투자 판단을 연습하는 문항과 채점, 해설, 오답 복습 흐름을 구성했습니다. | 브라우저 퀴즈 |
+| [GARIM · 문서 개인정보 마스킹](https://github.com/seoyoung9220/AIoT-GARIM) | 공유 대상에 따라 문서의 개인정보를 탐지하고 가리는 대외활동 팀 프로젝트입니다. | 팀 저장소 |
+| [MY MEMO · 바탕 화면 메모](projects/desktop-memo/README.md) | 개인 개발한 Windows 메모 앱에서 기념일까지의 날짜를 계산하고 이전 형식으로 저장한 일정도 읽을 수 있게 했습니다. | PowerShell 코드 · 가상 일정 |
