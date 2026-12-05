@@ -146,13 +146,34 @@ class HaccpStagingTests(unittest.TestCase):
         with self.assertRaises(ValueError):stage_response({'body':{'items':[{'prdlstNm':'이름만있음'}]}})
 
     def test_haccp_credential_is_separate_and_uses_its_own_entropy(self):
-        import os,base64
+        import base64
+        from types import SimpleNamespace
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory);folder=root/'.local/credentials';folder.mkdir(parents=True)
             (folder/'haccp.dpapi.json').write_text(json.dumps({'version':1,'protection':'windows-dpapi-current-user','ciphertext':base64.b64encode(b'fixture').decode()}),encoding='utf-8')
-            with patch.dict(os.environ,{'HACCP_API_KEY':''}),patch('eyes.credentials._unprotect_current_user',return_value=b'haccp-fixture-key') as decrypt:
+            # Mock this module's OS facade, without changing pathlib's real OS.
+            with patch('eyes.credentials.os',SimpleNamespace(name='nt',environ={})),patch('eyes.credentials._unprotect_current_user',return_value=b'haccp-fixture-key') as decrypt:
                 self.assertEqual(load_haccp_api_key(root),'haccp-fixture-key');self.assertEqual(decrypt.call_args.args[1],b'EYES:HACCP_API_KEY:v1')
             self.assertFalse((folder/'gemini.dpapi.json').exists())
+
+    def test_environment_credential_bypasses_windows_decryption_on_both_platforms(self):
+        from types import SimpleNamespace
+        for platform in ('nt','posix'):
+            with self.subTest(platform=platform),patch('eyes.credentials.os',SimpleNamespace(name=platform,environ={'HACCP_API_KEY':' haccp-fixture-key '})),patch('eyes.credentials._unprotect_current_user') as decrypt:
+                self.assertEqual(load_haccp_api_key(),'haccp-fixture-key')
+                decrypt.assert_not_called()
+
+    def test_non_windows_requires_environment_key_even_with_a_dpapi_file(self):
+        import base64
+        from types import SimpleNamespace
+        from eyes.credentials import CredentialError
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory);folder=root/'.local/credentials';folder.mkdir(parents=True)
+            (folder/'haccp.dpapi.json').write_text(json.dumps({'version':1,'protection':'windows-dpapi-current-user','ciphertext':base64.b64encode(b'fixture').decode()}),encoding='utf-8')
+            with patch('eyes.credentials.os',SimpleNamespace(name='posix',environ={})),patch('eyes.credentials._unprotect_current_user') as decrypt:
+                with self.assertRaisesRegex(CredentialError,'Set HACCP_API_KEY'):
+                    load_haccp_api_key(root)
+                decrypt.assert_not_called()
 
 
 if __name__=='__main__':unittest.main()
