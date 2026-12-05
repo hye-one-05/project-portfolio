@@ -1,0 +1,2 @@
+# Optional CPU OCR environment. The full tested lock is kept unchanged.
+-r requirements-lock.txt

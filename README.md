@@ -15,7 +15,7 @@
 |---|---|---|---|
 | **대표 · [뇌교종 XAI](projects/glioma-xai/README.md)** | 2026년 2학기 | 임상 특성만 사용한 모델과 유전자 변이 정보를 추가한 모델을 같은 데이터 분할에서 비교했습니다. SHAP으로 예측에 영향을 준 특성을 해석하고 유전자 중요도 순위가 얼마나 안정적인지 확인했습니다. | [기본 분석 노트북](projects/glioma-xai/notebooks/Glioma_XAI_Analysis.ipynb) · [심화 분석 노트북](projects/glioma-xai/notebooks/Glioma_XAI_Extended.ipynb) |
 | [먹어보조](https://github.com/ErenzaL/Meogeobojo) | 2026년 2학기 | 캡스톤 팀에서 음식점 추천 모델링을 맡았습니다. 거리만 반영한 모델과 취향·거리를 함께 반영한 모델의 상위 5개 추천 결과를 비교했습니다. | [팀 서비스 소개](https://github.com/ErenzaL/Meogeobojo#features) |
-| [EYES · 시각장애인 상품 구매 보조](projects/eyes-shopping/README.md) | 2026년 2학기 | 상품 포장의 글자 방향과 인식 신뢰도를 이용해 재촬영이 필요한 경우를 판별하고, 구매에 필요한 정보를 안내했습니다. | [OCR 판정 코드](projects/eyes-shopping/src/demo.py) · [가상 상품 예시](projects/eyes-shopping/examples/readings.json) |
+| [EYES · 시각장애인 상품 구매 보조](projects/eyes-shopping/README.md) | 2026년 2학기 | 상품 DB와 개인 프로필 및 실제 표시의 근거 검증을 연결한 음성 안내 웹서비스를 구현했습니다. 공개 예시는 API 키 없이 실행할 수 있습니다. | [설치와 실행](projects/eyes-shopping/README.md#빠른-실행) · [서비스 코드](projects/eyes-shopping/app.py) |
 | [졸업요건 RAG 챗봇](projects/graduation-search/README.md) | 2026년 2학기 | 졸업요건 질문과 규정 문장의 문자 유사도를 계산해 답변의 근거가 될 조항을 찾았습니다. | [검색 코드](projects/graduation-search/src/search.py) · [가상 규정](projects/graduation-search/examples/rules.json) |
 | [매장 결제 키오스크](projects/checkout-kiosk/README.md) | 2025년 1학기 | 성인·학생 인원, 결제 수단, 예약금 납부 여부를 반영해 최종 결제액을 계산했습니다. | [결제 프로그램](projects/checkout-kiosk/src/checkout.py) |
 | [PHROG · 개구리 점프 게임](projects/phrog-game/README.md) | 2024년 1학기 | 공개 Scratch 게임을 바탕으로 팀 과제에서 점수 처리와 재시작 동작을 다뤘습니다. | [Scratch 게임 파일](projects/phrog-game/PHROG.sb3) |
